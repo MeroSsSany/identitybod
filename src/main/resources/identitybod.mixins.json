@@ -1,0 +1,26 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.merosssany.identitybod.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "identitybod.refmap.json",
+  "mixins": [
+    "DragonBaseAccessor",
+    "DragonBaseMixin",
+    "DragonBreathUserAccessor",
+    "DragonHostilityMirrorMixin",
+    "DragonProjectileUserAccessor",
+    "FallDamageMixin",
+    "NearestAttackableTargetGoalMixin",
+    "TargetGoalAccessor",
+    "UnifiedProjectileMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
